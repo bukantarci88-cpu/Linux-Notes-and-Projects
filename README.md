@@ -19,7 +19,6 @@ This repository serves as a technical reference for Linux administration and sec
 ## 📚 Table of Contents
 
 ### 🐧 1. Linux Distributions and Fundamentals
-- [Lab 1: Distributions and Key Components](#lab-1-distributions-and-key-components)
   - Lab 1.1: Installing CentOS
   - Lab 1.2: Installing Ubuntu
   - Lab 1.3: Installing Kali Linux
