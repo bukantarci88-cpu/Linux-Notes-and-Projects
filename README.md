@@ -166,7 +166,7 @@ The repository includes practical work with the following technologies and utili
 
 | Category | Technologies / Tools |
 |---|---|
-| Linux Distributions | CentOS, Ubuntu, Kali Linux |
+| Linux Distributions | Arch Linux |
 | Shell & Scripting | Bash, Vim |
 | User Management | useradd, usermod, groupadd, sudo |
 | File Security | chmod, chown, ACL, SELinux |
